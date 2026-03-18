@@ -1,0 +1,32 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Model files (regenerated automatically)
+model/*.pkl
+model/*.pt
+
+# Generated data (regenerated automatically)
+data/parsed_logs.csv
+data/features.csv
+data/results.csv
+data/roc_curve.png
+data/confusion_matrix.png
+data/metrics_summary.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
